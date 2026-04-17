@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — Hanson Foundry</title>
+  <meta name="description" content="Get help with Hanson Foundry apps. Browse FAQs, find app-specific support pages, or contact us directly.">
+  <link rel="canonical" href="https://hanson-foundry.com/support/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0f; --surface: #12121a; --border: #1e1e2e;
+      --accent: #6366f1; --accent2: #a78bfa;
+      --text: #e2e2f0; --muted: #6b6b8a;
+    }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; line-height: 1.7; }
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; border-bottom: 1px solid var(--border); }
+    .nav-brand { font-size: 1.1rem; font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .nav-links a:hover { color: var(--text); }
+    main { max-width: 820px; margin: 0 auto; padding: 4rem 2rem; }
+    h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1rem; margin-bottom: 3rem; }
+    .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; margin-bottom: 3rem; display: flex; align-items: flex-start; gap: 1.5rem; }
+    .contact-icon { font-size: 2rem; }
+    .contact-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .contact-desc { color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .contact-link { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 0.6rem 1.4rem; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
+    h2 { font-size: 1.3rem; font-weight: 700; margin: 2.5rem 0 1.25rem; letter-spacing: -0.02em; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 1.25rem 0; }
+    .faq-q { font-weight: 600; margin-bottom: 0.6rem; }
+    .faq-a { color: var(--muted); font-size: 0.9rem; }
+    .apps-support { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+    .app-support-link { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 1.1rem; text-decoration: none; color: var(--text); font-size: 0.875rem; font-weight: 500; transition: border-color 0.2s; display: flex; justify-content: space-between; align-items: center; }
+    .app-support-link:hover { border-color: var(--accent); }
+    .app-support-link span { color: var(--muted); font-size: 0.8rem; }
+    footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 4rem; }
+    footer a { color: var(--muted); text-decoration: none; }
+    .footer-links { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-brand">Hanson Foundry</a>
+  <ul class="nav-links">
+    <li><a href="/#apps">Apps</a></li>
+    <li><a href="/support/">Support</a></li>
+    <li><a href="/privacy/">Privacy</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h1>Support</h1>
+  <p class="subtitle">Need help? We're here for it.</p>
+
+  <div class="contact-card">
+    <div class="contact-icon">✉️</div>
+    <div>
+      <div class="contact-title">Email Support</div>
+      <div class="contact-desc">For bug reports, feature requests, and general questions. We respond within 1–2 business days.</div>
+      <a href="mailto:support@hanson-foundry.com" class="contact-link">support@hanson-foundry.com</a>
+    </div>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <div class="faq-q">How do I transfer my license to a new Mac?</div>
+    <div class="faq-a">All Hanson Foundry apps are distributed through the Mac App Store or iOS App Store. Your purchase is tied to your Apple ID, so you can download and install on any Mac or iOS device signed in with the same Apple ID at no extra charge.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Do any apps require an internet connection?</div>
+    <div class="faq-a">Most apps are fully offline. A few apps (Foundry Proxy, InputLeap, Foundry Color) access your local network or the internet only for features you explicitly trigger — never for telemetry or licensing.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">What macOS version is required?</div>
+    <div class="faq-a">All apps require macOS 12.0 (Monterey) or later. Apps featuring Apple Silicon-specific acceleration (MacDroneMap, Foundry Mic) require an Apple Silicon Mac (M1 or later).</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Do you offer refunds?</div>
+    <div class="faq-a">Refunds are handled directly by Apple through the App Store. Visit <a href="https://reportaproblem.apple.com" style="color: var(--accent2);">reportaproblem.apple.com</a> to request a refund for any App Store purchase. We have no control over the refund process but support Apple's standard 14-day policy.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Are there educational or volume discounts?</div>
+    <div class="faq-a">Apple offers volume licensing for iOS and macOS apps through Apple Business Manager and Apple School Manager. Contact <a href="mailto:support@hanson-foundry.com" style="color: var(--accent2);">support@hanson-foundry.com</a> for bulk licensing inquiries.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Where is my data stored?</div>
+    <div class="faq-a">All data is processed and stored on your device. We do not transmit your files, documents, or project data to any server. See our <a href="/privacy/" style="color: var(--accent2);">Privacy Policy</a> for full details.</div>
+  </div>
+
+  <h2>App-Specific Support</h2>
+
+  <div class="apps-support">
+    <a href="/support/foundry-aero/" class="app-support-link">MacDroneMap <span>$49.99</span></a>
+    <a href="/support/foundry-hex/" class="app-support-link">GhidraMac <span>$49.99</span></a>
+    <a href="/support/foundry-light/" class="app-support-link">StageLight <span>$29.99</span></a>
+    <a href="/support/foundry-proxy/" class="app-support-link">Foundry Proxy <span>$14.99</span></a>
+    <a href="/support/foundry-mic/" class="app-support-link">Foundry Mic <span>$9.99</span></a>
+    <a href="/support/foundry-link/" class="app-support-link">InputLeap <span>$9.99</span></a>
+    <a href="/support/foundry-press/" class="app-support-link">Foundry Press <span>$9.99</span></a>
+    <a href="/support/foundry-quill/" class="app-support-link">Foundry Quill <span>$9.99</span></a>
+    <a href="/support/foundry-amp/" class="app-support-link">Foundry Amp <span>$9.99</span></a>
+    <a href="/support/foundry-capture/" class="app-support-link">Foundry Capture <span>$4.99</span></a>
+    <a href="/support/foundry-circuit/" class="app-support-link">Foundry Circuit <span>$4.99</span></a>
+    <a href="/support/foundry-stems/" class="app-support-link">Foundry Stems <span>$4.99</span></a>
+    <a href="/support/foundry-survey/" class="app-support-link">Foundry Survey <span>$4.99</span></a>
+    <a href="/support/foundry-tome/" class="app-support-link">Foundry Tome <span>$4.99</span></a>
+    <a href="/support/foundry-scribe/" class="app-support-link">Foundry Scribe <span>Free + IAP</span></a>
+    <a href="/support/foundry-color/" class="app-support-link">Foundry Color <span>Free</span></a>
+    <a href="/support/foundry-echo/" class="app-support-link">Foundry Echo <span>Free</span></a>
+    <a href="/support/foundry-sage/" class="app-support-link">Foundry Sage <span>Free</span></a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#apps">Apps</a>
+    <a href="/support/">Support</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <a href="mailto:hello@hanson-foundry.com">Contact</a>
+  </div>
+  <p>&copy; 2026 Hanson Foundry. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
