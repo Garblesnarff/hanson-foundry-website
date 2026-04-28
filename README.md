@@ -10,7 +10,8 @@ website/
   privacy/index.html      # Privacy policy (REQUIRED for App Store submissions)
   support/index.html      # Support hub
   apps/
-    macdroneMAP/index.html   # MacDroneMap landing page (Wave 1 flagship)
+    index.html            # App directory index
+    foundry-*/index.html  # Per-app marketing pages generated from _aso metadata
 ```
 
 ## Deployment Requirements
@@ -71,8 +72,7 @@ Each app in the ASO metadata references:
 - [x] Homepage (index.html)
 - [x] Privacy policy page
 - [x] Support hub page
-- [x] MacDroneMap landing page
-- [ ] Remaining Wave 1 app pages (GhidraMac, StageLight, Foundry Proxy, Foundry Mic, InputLeap, Foundry Press, Foundry Quill)
+- [x] All ASO marketing pages under `/apps/foundry-{name}/` (generated from `_aso/*.json`)
 - [x] Hosting deployment (GitHub Pages)
 - [ ] DNS cutover to `hanson-foundry.com`
 - [ ] SSL certificate validation on custom domain
