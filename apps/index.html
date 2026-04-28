@@ -3,69 +3,422 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>App Marketing Pages — Hanson Foundry</title>
-  <meta name="description" content="Browse all Hanson Foundry app marketing pages.">
+  <title>All Apps — Hanson Foundry</title>
+  <meta name="description" content="Browse all Hanson Foundry app marketing pages and App Store launch details.">
   <link rel="canonical" href="https://hanson-foundry.com/apps/">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --bg: #0f1720; --surface: #17212e; --border: #253042; --text: #e8f0fb; --muted: #9db0c8; --accent: #1d9bf0; }
-    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; line-height: 1.6; }
-    main { max-width: 980px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
-    h1 { font-size: 2rem; margin-bottom: 0.6rem; letter-spacing: -0.03em; }
-    p { color: var(--muted); margin-bottom: 2rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.9rem; }
-    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 1rem; text-decoration: none; color: var(--text); }
-    .card:hover { border-color: var(--accent); }
-    .name { font-weight: 700; margin-bottom: 0.35rem; }
-    .meta { color: var(--muted); font-size: 0.85rem; }
+    :root {
+      --bg: #0f1218;
+      --surface: #161b24;
+      --border: #2a3444;
+      --text: #e7edf9;
+      --muted: #98a6bf;
+      --accent: #3ba4ff;
+      --good: #66d18f;
+    }
+    body { background: radial-gradient(circle at top right, #18263a 0%, #0f1218 45%); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; line-height: 1.55; }
+    nav { padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); background: rgba(15, 18, 24, 0.9); position: sticky; top: 0; }
+    nav a { color: var(--text); text-decoration: none; font-weight: 700; }
+    header { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.5rem 1rem; }
+    h1 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -0.03em; margin-bottom: 0.6rem; }
+    header p { color: var(--muted); max-width: 62ch; }
+    .grid { max-width: 1100px; margin: 0 auto; padding: 1.2rem 1.5rem 3rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { display: block; text-decoration: none; color: inherit; border: 1px solid var(--border); background: var(--surface); border-radius: 14px; padding: 1rem; transition: transform 0.2s, border-color 0.2s; }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h2 { font-size: 1.05rem; margin-bottom: 0.4rem; letter-spacing: -0.02em; }
+    .card .sub { color: var(--accent); font-size: 0.84rem; margin-bottom: 0.6rem; }
+    .card .desc { color: #cad4e5; font-size: 0.85rem; }
+    .meta { margin-top: 0.8rem; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; color: var(--muted); font-size: 0.78rem; }
+    .meta span:last-child { color: var(--good); font-weight: 700; }
   </style>
 </head>
 <body>
-<main>
-  <h1>Hanson Foundry Apps</h1>
-  <p>Marketing pages for all published and in-progress Foundry apps.</p>
-  <div class="grid"><a class="card" href="/apps/foundry-aero/"><div class="name">MacDroneMap</div><div class="meta">macOS · Graphics &amp; Design · $49.99</div></a>
-    <a class="card" href="/apps/foundry-amp/"><div class="name">Foundry Amp</div><div class="meta">macOS · Music · $9.99</div></a>
-    <a class="card" href="/apps/foundry-capture/"><div class="name">Foundry Capture</div><div class="meta">macOS · Photo &amp; Video · $4.99</div></a>
-    <a class="card" href="/apps/foundry-circuit/"><div class="name">Foundry Circuit</div><div class="meta">iPadOS · Productivity · $4.99</div></a>
-    <a class="card" href="/apps/foundry-clip/"><div class="name">Foundry Clip</div><div class="meta">macOS · Productivity · $4.99</div></a>
-    <a class="card" href="/apps/foundry-color/"><div class="name">Foundry Color</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-convert/"><div class="name">Foundry Convert</div><div class="meta">macOS · Productivity · $4.99</div></a>
-    <a class="card" href="/apps/foundry-dos/"><div class="name">Foundry DOS</div><div class="meta">macOS+iOS · Games · Free</div></a>
-    <a class="card" href="/apps/foundry-echo/"><div class="name">Foundry Echo</div><div class="meta">macOS · Music · Free</div></a>
-    <a class="card" href="/apps/foundry-form/"><div class="name">Foundry Form</div><div class="meta">iOS · Health &amp; Fitness · Free</div></a>
-    <a class="card" href="/apps/foundry-frame/"><div class="name">Foundry Frame</div><div class="meta">iPadOS · Entertainment · Free</div></a>
-    <a class="card" href="/apps/foundry-gaze/"><div class="name">Foundry Gaze</div><div class="meta">iOS · Business · $4.99</div></a>
-    <a class="card" href="/apps/foundry-hex/"><div class="name">GhidraMac</div><div class="meta">macOS · Developer Tools · $49.99</div></a>
-    <a class="card" href="/apps/foundry-hone/"><div class="name">Foundry Hone</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-light/"><div class="name">StageLight</div><div class="meta">macOS · Music · $29.99</div></a>
-    <a class="card" href="/apps/foundry-link/"><div class="name">InputLeap</div><div class="meta">macOS · Utilities · $9.99</div></a>
-    <a class="card" href="/apps/foundry-medic/"><div class="name">Foundry Medic</div><div class="meta">macOS · Reference · Free</div></a>
-    <a class="card" href="/apps/foundry-mesh/"><div class="name">Foundry Mesh</div><div class="meta">macOS · Graphics &amp; Design · Free</div></a>
-    <a class="card" href="/apps/foundry-mic/"><div class="name">Foundry Mic</div><div class="meta">macOS · Utilities · $9.99</div></a>
-    <a class="card" href="/apps/foundry-muse/"><div class="name">Foundry Muse</div><div class="meta">macOS · Music · Free</div></a>
-    <a class="card" href="/apps/foundry-park/"><div class="name">Foundry Park</div><div class="meta">iPadOS · Games · $4.99</div></a>
-    <a class="card" href="/apps/foundry-pcb/"><div class="name">Foundry PCB</div><div class="meta">macOS · Utilities · $4.99</div></a>
-    <a class="card" href="/apps/foundry-pixel/"><div class="name">Foundry Pixel</div><div class="meta">iPadOS · Graphics &amp; Design · Free</div></a>
-    <a class="card" href="/apps/foundry-press/"><div class="name">Foundry Press</div><div class="meta">macOS · Productivity · $9.99</div></a>
-    <a class="card" href="/apps/foundry-proxy/"><div class="name">Foundry Proxy</div><div class="meta">macOS · Developer Tools · $14.99</div></a>
-    <a class="card" href="/apps/foundry-pulse/"><div class="name">Foundry Pulse</div><div class="meta">macOS · Utilities · Free</div></a>
-    <a class="card" href="/apps/foundry-quest/"><div class="name">Foundry Quest</div><div class="meta">macOS+iOS · Games · Free</div></a>
-    <a class="card" href="/apps/foundry-quill/"><div class="name">Foundry Quill</div><div class="meta">macOS · Productivity · $9.99</div></a>
-    <a class="card" href="/apps/foundry-sage/"><div class="name">Foundry Sage</div><div class="meta">macOS · Productivity · Free</div></a>
-    <a class="card" href="/apps/foundry-scribe/"><div class="name">Foundry Scribe</div><div class="meta">macOS · Productivity · Free</div></a>
-    <a class="card" href="/apps/foundry-slag/"><div class="name">Foundry Slag</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-slice/"><div class="name">Foundry Slice</div><div class="meta">iPadOS · Utilities · $4.99</div></a>
-    <a class="card" href="/apps/foundry-solve/"><div class="name">Foundry Solve</div><div class="meta">iOS · Education · Free</div></a>
-    <a class="card" href="/apps/foundry-spatial/"><div class="name">Foundry Spatial</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-stems/"><div class="name">Foundry Stems</div><div class="meta">macOS · Music · $4.99</div></a>
-    <a class="card" href="/apps/foundry-survey/"><div class="name">Foundry Survey</div><div class="meta">macOS · Utilities · $4.99</div></a>
-    <a class="card" href="/apps/foundry-swap/"><div class="name">Foundry Swap</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-tome/"><div class="name">Foundry Tome</div><div class="meta">macOS · Books · $4.99</div></a>
-    <a class="card" href="/apps/foundry-trace/"><div class="name">Foundry Trace</div><div class="meta">macOS · Graphics &amp; Design · Free</div></a>
-    <a class="card" href="/apps/foundry-track/"><div class="name">Foundry Track</div><div class="meta">macOS+iOS · Music · Free</div></a>
-    <a class="card" href="/apps/foundry-veil/"><div class="name">Foundry Veil</div><div class="meta">macOS · Photo &amp; Video · Free</div></a>
-    <a class="card" href="/apps/foundry-vox/"><div class="name">Foundry Vox</div><div class="meta">macOS · Utilities · $9.99</div></a></div>
-</main>
+  <nav><a href="/">Hanson Foundry</a></nav>
+  <header>
+    <h1>All Hanson Foundry Apps</h1>
+    <p>App marketing pages aligned to ASO metadata for App Store submissions. Privacy policy is shared at <a href="/privacy/" style="color: var(--accent); text-decoration: none;">/privacy/</a>.</p>
+  </header>
+  <main class="grid">
+<a class="card" href="/apps/foundry-aero/">
+  <h2>MacDroneMap</h2>
+  <p class="sub">Drone Photogrammetry Suite</p>
+  <p class="desc">Turn drone photos into orthomosaics, 3D terrain models, and point clouds. 100% offline. No subscriptions. Professional GIS output on your Mac.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$49.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-amp/">
+  <h2>Foundry Amp</h2>
+  <p class="sub">Neural Guitar Amp Modeler</p>
+  <p class="desc">Play through authentic neural amp models with &lt;5ms latency. Load ToneHunt profiles. AUv3 plugin for any DAW. Your amp, your tone, your Mac.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-capture/">
+  <h2>Foundry Capture</h2>
+  <p class="sub">Screen Recording &amp; GIF Maker</p>
+  <p class="desc">Capture any screen region. Annotate in real time. Export as GIF, WebM, or MP4. The fastest way to make professional screen recordings on your Mac.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-circuit/">
+  <h2>Foundry Circuit</h2>
+  <p class="sub">Circuit Design for iPad</p>
+  <p class="desc">Design circuits on your iPad. Breadboard or schematic view. Smart wire routing. BOM export. Apple Pencil support. No subscription. No cloud.</p>
+  <div class="meta">
+    <span>iPadOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-clip/">
+  <h2>Foundry Clip</h2>
+  <p class="sub">Clipboard History &amp; Snippets</p>
+  <p class="desc">The forge remembers everything. Unlimited clipboard history, instant search, reusable snippets. Press ⌘⇧V to find any copy instantly.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-color/">
+  <h2>Foundry Color</h2>
+  <p class="sub">AI Photo &amp; Video Colorizer</p>
+  <p class="desc">Bring black-and-white photos and videos to life with AI colorization. 100% local. No cloud. No subscription. Artistic and historically-plausible modes.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-convert/">
+  <h2>Foundry Convert</h2>
+  <p class="sub">Batch Media Converter</p>
+  <p class="desc">Drag. Drop. Convert. Batch convert video, audio, and images across 19 format presets. Parallel processing. Zero cloud. One-time purchase.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-dos/">
+  <h2>Foundry DOS</h2>
+  <p class="sub">Classic DOS Game Launcher</p>
+  <p class="desc">Play classic DOS games on macOS and iPad. Polished launcher, save state management, controller support. Powered by DOSBox. No subscription.</p>
+  <div class="meta">
+    <span>macOS+iOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-echo/">
+  <h2>Foundry Echo</h2>
+  <p class="sub">Voice Cloning &amp; Text-to-Speech</p>
+  <p class="desc">Clone any voice with 10 seconds of audio. Generate speech with emotion and speed control. 100% offline. Built on OpenVoice V2.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-form/">
+  <h2>Foundry Form</h2>
+  <p class="sub">AI Pose &amp; Motion Coach</p>
+  <p class="desc">Real-time AI form coaching for squats, deadlifts, and more. Live skeleton overlay, 0–100% form scoring, automatic rep counting. No internet. No subscription.</p>
+  <div class="meta">
+    <span>iOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-frame/">
+  <h2>Foundry Frame</h2>
+  <p class="sub">2D Animation Studio for iPad</p>
+  <p class="desc">Create frame-by-frame 2D animations on iPad with Apple Pencil. Onion skinning, frame timeline, GIF/MP4 export. Forge frames. Animate stories.</p>
+  <div class="meta">
+    <span>iPadOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-gaze/">
+  <h2>Foundry Gaze</h2>
+  <p class="sub">Eye-Tracking Teleprompter</p>
+  <p class="desc">Hands-free teleprompter that scrolls with your eyes. TrueDepth gaze tracking. Look away to pause. No remotes, no foot pedals. Just your eyes.</p>
+  <div class="meta">
+    <span>iOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-hex/">
+  <h2>GhidraMac</h2>
+  <p class="sub">Reverse Engineering Suite</p>
+  <p class="desc">Native macOS reverse engineering. Binary analysis, decompilation, call graphs. Powered by Ghidra. Built for security researchers and malware analysts.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$49.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-hone/">
+  <h2>Foundry Hone</h2>
+  <p class="sub">AI Photo Upscaler &amp; Enhancer</p>
+  <p class="desc">Upscale photos 2x or 4x with Real-ESRGAN. Auto face restoration with GFPGAN. Before/after comparison. 100% local. No cloud. No subscription.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-light/">
+  <h2>StageLight</h2>
+  <p class="sub">DMX Lighting Controller</p>
+  <p class="desc">Native DMX lighting controller for macOS and iPad. 200+ fixture presets. Scene programming, cue lists, MIDI mapping. Built for DJs, theater, and events.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$29.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-link/">
+  <h2>InputLeap</h2>
+  <p class="sub">Cross-Machine Keyboard &amp; Mouse</p>
+  <p class="desc">Share one keyboard and mouse across Mac, Linux, and Windows. Automatic Bonjour discovery. Clipboard sync. Encrypted TLS links. No hardware KVM needed.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-medic/">
+  <h2>Foundry Medic</h2>
+  <p class="sub">Offline Survival Encyclopedia</p>
+  <p class="desc">Offline survival, medical, and wilderness first aid encyclopedia. Search instantly. No internet required. Based on WikiMed and Wikipedia offline archives.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-mesh/">
+  <h2>Foundry Mesh</h2>
+  <p class="sub">3D Model Viewer &amp; USDZ Export</p>
+  <p class="desc">View 30+ 3D model formats. Inspect geometry, toggle wireframe, measure dimensions. Export to USDZ for Apple Vision Pro and AR Quick Look.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-mic/">
+  <h2>Foundry Mic</h2>
+  <p class="sub">AI Noise Cancellation</p>
+  <p class="desc">System-wide AI noise cancellation for macOS. Virtual mic that works in Zoom, Teams, Discord, OBS, FaceTime. Built with DeepFilterNet3 + Rust. Always on.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-muse/">
+  <h2>Foundry Muse</h2>
+  <p class="sub">AI Music Generator</p>
+  <p class="desc">Generate original music from text prompts. 100% offline. Powered by AudioCraft MusicGen. Genre presets, waveform preview, WAV/MP3 export. No subscription.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-park/">
+  <h2>Foundry Park</h2>
+  <p class="sub">Theme Park Builder</p>
+  <p class="desc">Build and manage theme parks on iPad. Native OpenRCT2 port with touch controls, Apple Pencil precision, and iCloud save sync. No subscription.</p>
+  <div class="meta">
+    <span>iPadOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-pcb/">
+  <h2>Foundry PCB</h2>
+  <p class="sub">Gerber &amp; PCB File Viewer</p>
+  <p class="desc">View Gerber files, PCB layouts, and drill files natively on macOS. Layer-by-layer inspection, copper traces, drill holes, silkscreen. No Windows VM needed.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-pixel/">
+  <h2>Foundry Pixel</h2>
+  <p class="sub">Pixel Art &amp; Animation Studio</p>
+  <p class="desc">Pixel art studio for iPad with Apple Pencil. Layers, blend modes, frame animation, onion skinning. Built-in palettes. GIF and sprite sheet export.</p>
+  <div class="meta">
+    <span>iPadOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-press/">
+  <h2>Foundry Press</h2>
+  <p class="sub">Typst Document Editor</p>
+  <p class="desc">Native macOS Typst editor with live PDF preview. Syntax highlighting, instant compile, side-by-side layout. The modern alternative to LaTeX on your Mac.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-proxy/">
+  <h2>Foundry Proxy</h2>
+  <p class="sub">Network Traffic Debugger</p>
+  <p class="desc">Intercept, inspect, and replay HTTP/HTTPS traffic on macOS. Certificate pinning bypass. WebSocket support. Local proxy for debugging APIs and mobile apps.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$14.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-pulse/">
+  <h2>Foundry Pulse</h2>
+  <p class="sub">Mac Hardware Monitor</p>
+  <p class="desc">Real-time CPU, GPU, memory, disk, and network monitoring for M-series Macs. Menu bar sparklines, historical graphs, and smart alerts. Built for Apple Silicon.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-quest/">
+  <h2>Foundry Quest</h2>
+  <p class="sub">Classic Adventure Game Player</p>
+  <p class="desc">Play classic point-and-click adventure games (Monkey Island, Day of Tentacle, etc.) with a polished native launcher. Powered by ScummVM. macOS + iPad.</p>
+  <div class="meta">
+    <span>macOS+iOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-quill/">
+  <h2>Foundry Quill</h2>
+  <p class="sub">Offline Grammar &amp; Style Check</p>
+  <p class="desc">System-wide offline grammar checker for macOS. Works in Mail, Safari, Slack, Pages. 25+ languages. No internet. No subscription. No surveillance.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-sage/">
+  <h2>Foundry Sage</h2>
+  <p class="sub">Private AI Document Q&amp;A</p>
+  <p class="desc">Chat with your PDFs and documents using local AI. No cloud upload. No ChatGPT subscription. Answers grounded in your files. For lawyers, researchers, and professionals.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-scribe/">
+  <h2>Foundry Scribe</h2>
+  <p class="sub">OCR &amp; Document Digitizer</p>
+  <p class="desc">Extract text from images and PDFs with AI OCR. Table detection, Markdown export, batch processing. 100% offline. Powered by doctr.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-slag/">
+  <h2>Foundry Slag</h2>
+  <p class="sub">AI Background Remover</p>
+  <p class="desc">Remove backgrounds from images instantly. Edge refinement, background replacement, batch processing. 100% local. Built for Etsy sellers, marketers, and designers.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-slice/">
+  <h2>Foundry Slice</h2>
+  <p class="sub">3D Print Slicer for iPad</p>
+  <p class="desc">Full-featured 3D print slicer on iPad. Import STL/OBJ, configure settings, preview layers, export G-code. Powered by CuraEngine. No desktop required.</p>
+  <div class="meta">
+    <span>iPadOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-solve/">
+  <h2>Foundry Solve</h2>
+  <p class="sub">Camera Math Solver</p>
+  <p class="desc">Point your camera at any math problem and get step-by-step solutions instantly. Algebra, calculus, geometry, and handwritten equations. 100% offline.</p>
+  <div class="meta">
+    <span>iOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-spatial/">
+  <h2>Foundry Spatial</h2>
+  <p class="sub">Spatial Photo Creator</p>
+  <p class="desc">Convert any 2D photo to Apple Spatial Photo (stereo HEIC) for Vision Pro viewing. AI depth estimation. 100% offline. No Vision Pro required to create.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-stems/">
+  <h2>Foundry Stems</h2>
+  <p class="sub">Audio Stem Organizer</p>
+  <p class="desc">Organize music production stems by role and type. Drag audio files, tag billets, export bloom manifests. The forge for your session organization workflow.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-survey/">
+  <h2>Foundry Survey</h2>
+  <p class="sub">Disk Space Visualizer</p>
+  <p class="desc">Visualize your Mac&apos;s disk usage as an interactive treemap. Find large files, detect duplicates, iCloud awareness. Faster and cheaper than DaisyDisk.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-swap/">
+  <h2>Foundry Swap</h2>
+  <p class="sub">Local Video Face Swapper</p>
+  <p class="desc">Swap faces in photos and videos locally. No cloud APIs. No watermarks. Built on FaceFusion (MIT). 100% private. For creative and educational use.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-tome/">
+  <h2>Foundry Tome</h2>
+  <p class="sub">E-Book Library Manager</p>
+  <p class="desc">Beautiful native Calibre replacement for macOS. Manage, convert, and read your DRM-free e-book library with iCloud sync and a stunning UI.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$4.99</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-trace/">
+  <h2>Foundry Trace</h2>
+  <p class="sub">Bitmap to Vector Converter</p>
+  <p class="desc">Convert bitmap images to clean SVG, PDF, and EPS vectors. Threshold, corner smoothing, and path controls. For designers, Etsy sellers, Cricut, and laser cutters.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-track/">
+  <h2>Foundry Track</h2>
+  <p class="sub">Tracker Music Studio</p>
+  <p class="desc">Play, compose, and edit MOD, XM, IT, and S3M tracker modules. Grid tracker UI, real-time playback with CoreAudio, MIDI input. No latency. No cloud.</p>
+  <div class="meta">
+    <span>macOS+iOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-veil/">
+  <h2>Foundry Veil</h2>
+  <p class="sub">Privacy Blurring Tool</p>
+  <p class="desc">Auto-detect and blur faces, license plates, and screens in photos and videos. Privacy-first. 100% offline. No manual editing required. Fast.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>Free</span>
+  </div>
+</a>
+<a class="card" href="/apps/foundry-vox/">
+  <h2>Foundry Vox</h2>
+  <p class="sub">Local TTS &amp; Voice Cloning</p>
+  <p class="desc">Text-to-speech and voice cloning on your Mac. Record a 30-second clip, clone any voice, run any script through it. No upload, no ElevenLabs credits, no cloud.</p>
+  <div class="meta">
+    <span>macOS</span>
+    <span>$9.99</span>
+  </div>
+</a>
+
+  </main>
 </body>
 </html>
