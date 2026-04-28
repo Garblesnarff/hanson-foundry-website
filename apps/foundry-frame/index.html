@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundry Frame — 2D Animation Studio for iPad</title>
+  <meta name="description" content="Create frame-by-frame 2D animations on iPad with Apple Pencil. Onion skinning, frame timeline, GIF/MP4 export. Forge frames. Animate stories.">
+  <meta property="og:title" content="Foundry Frame — 2D Animation Studio for iPad">
+  <meta property="og:description" content="Create frame-by-frame 2D animations on iPad with Apple Pencil. Onion skinning, frame timeline, GIF/MP4 export. Forge frames. Animate stories.">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://hanson-foundry.com/apps/foundry-frame/">
+  <link rel="canonical" href="https://hanson-foundry.com/apps/foundry-frame/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f1218;
+      --surface: #161b24;
+      --surface-soft: #1d2430;
+      --border: #2a3444;
+      --text: #e7edf9;
+      --muted: #98a6bf;
+      --accent: #3ba4ff;
+      --accent-strong: #1f8beb;
+      --good: #66d18f;
+    }
+    body { background: radial-gradient(circle at top right, #18263a 0%, #0f1218 45%); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; line-height: 1.6; min-height: 100vh; }
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); background: rgba(15, 18, 24, 0.9); backdrop-filter: blur(10px); position: sticky; top: 0; }
+    .brand { color: var(--text); text-decoration: none; font-weight: 700; letter-spacing: -0.02em; }
+    .nav-links { list-style: none; display: flex; gap: 1rem; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { max-width: 980px; margin: 0 auto; padding: 4rem 1.5rem 2rem; display: grid; grid-template-columns: 1fr auto; gap: 1.25rem; align-items: start; }
+    .eyebrow { color: var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.8rem; }
+    h1 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -0.04em; line-height: 1.1; margin-bottom: 0.7rem; }
+    .subtitle { color: var(--muted); margin-bottom: 1.25rem; max-width: 55ch; }
+    .meta { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .pill { font-size: 0.8rem; border: 1px solid var(--border); background: var(--surface); color: var(--muted); padding: 0.2rem 0.6rem; border-radius: 999px; }
+    .price { font-size: 1.6rem; font-weight: 800; color: var(--good); background: rgba(102, 209, 143, 0.08); border: 1px solid rgba(102, 209, 143, 0.25); padding: 0.7rem 1rem; border-radius: 12px; min-width: 170px; text-align: center; }
+    .price-note { display: block; color: var(--muted); font-size: 0.75rem; margin-top: 0.15rem; font-weight: 500; }
+    main { max-width: 980px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+    section { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.4rem; margin-top: 1rem; }
+    h2 { font-size: 1.1rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+    .lede { color: var(--muted); }
+    .long-copy { color: #c8d3e6; white-space: pre-wrap; }
+    .tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tag { font-size: 0.78rem; color: var(--muted); border: 1px solid var(--border); background: var(--surface-soft); border-radius: 7px; padding: 0.2rem 0.55rem; }
+    ul { padding-left: 1.2rem; color: #c8d3e6; }
+    li { margin-bottom: 0.35rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.1rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; border-radius: 10px; font-weight: 650; font-size: 0.92rem; padding: 0.7rem 1rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-strong); }
+    .btn-secondary { background: var(--surface-soft); color: var(--text); border: 1px solid var(--border); }
+    footer { border-top: 1px solid var(--border); padding: 1.8rem 1.5rem; text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 2rem; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; padding-top: 2.8rem; }
+      .price { width: fit-content; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="/">Hanson Foundry</a>
+    <ul class="nav-links">
+      <li><a href="/#apps">All Apps</a></li>
+      <li><a href="/support/">Support</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">iPadOS · Entertainment · Graphics &amp; Design</p>
+      <h1>Foundry Frame</h1>
+      <p class="subtitle">2D Animation Studio for iPad</p>
+      <div class="meta">
+        <span class="pill">foundry-frame</span>
+        <span class="pill">Age 4+</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/support/foundry-frame/">Get support</a>
+        <a class="btn btn-secondary" href="/privacy/">Read privacy policy</a>
+      </div>
+    </div>
+    <div class="price">Free<span class="price-note">One-time App Store pricing</span></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p class="lede">Create frame-by-frame 2D animations on iPad with Apple Pencil. Onion skinning, frame timeline, GIF/MP4 export. Forge frames. Animate stories.</p>
+    </section>
+
+    <section>
+      <h2>Details</h2>
+      <div class="long-copy">Foundry Frame is a professional 2D animation studio built for iPad and Apple Pencil.
+
+Draw frame by frame. Preview in real time. Export and share.
+
+DRAW
+• Full-featured canvas with Apple Pencil pressure and tilt support
+• 60+ brush styles (Pro): pencil, ink, paint, airbrush, and more
+• Instant eraser with tilt detection
+• Unlimited canvas size with pinch-to-zoom navigation
+
+ANIMATE
+• Onion skinning — see your previous frame at 30% opacity for smooth motion
+• Frame timeline — scroll through, reorder frames by drag
+• Playback control: 1–60 fps, frame-by-frame scrub
+• Copy, duplicate, and insert frames easily
+
+LAYERS (Pro)
+• Foreground, background, and custom drawing layers
+• Non-destructive layer blending
+• Background image import for reference
+
+EXPORT
+• GIF: web-ready with frame delay control
+• MP4: share to social media (Pro)
+• PNG sequence: for game engines and compositing
+• Sprite sheet: for game developers (Pro)
+
+FOR
+• Animators at any level
+• Comic artists and storytellers
+• Game developers creating sprite art
+• Educators teaching animation principles</div>
+    </section>
+
+    <section>
+      <h2>Feature screenshot checklist</h2>
+      <ul>
+        <li>Hero: iPad in landscape showing animation canvas with onion skinning and frame timeline</li>
+<li>Brush picker with 60+ brush styles shown in a scrollable grid</li>
+<li>Multi-layer panel showing foreground/background layer separation</li>
+<li>Playback preview of a completed animation loop</li>
+<li>Export panel showing GIF, MP4, PNG sequence, and sprite sheet options</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Keywords</h2>
+      <div class="tags"><span class="tag">animation</span><span class="tag">2D animation</span><span class="tag">frame by frame</span><span class="tag">Apple Pencil</span><span class="tag">onion skinning</span><span class="tag">GIF maker</span><span class="tag">cartoon</span><span class="tag">draw</span><span class="tag">flipbook</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hanson Foundry. <a href="/privacy/" style="color: var(--muted);">Privacy Policy</a> · <a href="mailto:support@hanson-foundry.com" style="color: var(--muted);">support@hanson-foundry.com</a></p>
+  </footer>
+</body>
+</html>
